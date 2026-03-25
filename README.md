@@ -1,1 +1,3 @@
-# M-dicos-y-profesionales-argentinos
+# Méicos-y-profesionales-argentinos
+ACOSTA, Julián Loreto
+Veterinario y profesor. Nació en Entre Ríos, el 10 de diciembre de 1884. Cursó estudios en esa ciudad, donde se recibió de maestro en 1907. Vino a Buenos Aires y, mientras ejercía la docencia, ingresó a la Facultad de Agronomía y Veterinaria, graduándose en esta última especialidad. Fue enviado en comisión al Territorio Nacional de Neuquén para estudiar el “huecú” o “haicu”, enfermedad de tipo nervioso propia de las especies herbívoras de la Patagonia. El Dr. Acosta logró descubrir que era producida por la ingestión de una gramínea llamada “gorrión blanco”.
